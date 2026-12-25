@@ -1,4 +1,3 @@
-
 name: Update GitHub Analytics
 
 on:
@@ -15,7 +14,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
 
       - name: Create profile directory
         run: mkdir -p profile
@@ -37,11 +36,8 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate contribution streak
-        uses: zients/github-readme-streak-stats@v2
-        with:
-          options: user=${{ github.repository_owner }}&theme=transparent&hide_border=true&ring=3B82F6&fire=8B5CF6
-          path: profile/streak.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -fsSL "https://streak-stats.demolab.com/?user=${{ github.repository_owner }}&theme=transparent&hide_border=true&ring=3B82F6&fire=8B5CF6" -o profile/streak.svg
 
       - name: Commit generated statistics
         run: |
