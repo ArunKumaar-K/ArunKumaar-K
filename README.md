@@ -150,7 +150,9 @@ An educational network scanning application.
 </p>
 
 ---
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ArunKumaar-K&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 
 
