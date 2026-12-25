@@ -47,7 +47,7 @@ I enjoy building practical applications, exploring backend technologies and unde
 
 | Category | Technologies |
 |:---:|:---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=java,python,mysql&theme=dark" height="40" /> |
+<!-- | **Languages** | <img src="https://skillicons.dev/icons?i=java,python,mysql&theme=dark" height="40" /> | --->
 | **Languages** | <img src="https://skillicons.dev/icons?i=java,python,mysql&theme=dark" height="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" height="40" /> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" height="40" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" height="40" /> |
