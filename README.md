@@ -23,11 +23,6 @@
   <img src="https://img.shields.io/badge/Email-Backup-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 
-<!--
-<a href="https://leetcode.com/u/ArunKevil/">
-  <img src="https://img.shields.io/badge/LeetCode-ArunKevil-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a> 
--->
 
 </div>
 
@@ -229,6 +224,10 @@ An educational network scanning application.
 
 <a href="mailto:arunkumaarksa1@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://leetcode.com/u/ArunKevil/">
+  <img src="https://img.shields.io/badge/LeetCode-ArunKevil-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <br/><br/>
