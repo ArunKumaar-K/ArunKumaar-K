@@ -16,11 +16,11 @@
 <a href="https://www.linkedin.com/in/arun-k-05074b285">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0969DA?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
-1**<a href="mailto:arunkumaarksa@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+<a href="mailto:arunkumaarksa1@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Primary-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
-2<a href="mailto:arunkumaarksa1@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+<a href="mailto:arunkumaarksa@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Backup-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
