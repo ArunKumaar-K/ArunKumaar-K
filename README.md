@@ -150,10 +150,24 @@ An educational network scanning application.
 </p>
 
 ---
+
+<h2 align="center">GitHub Analytics</h2>
+
+<p align="center">
+  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="./profile/streak.svg" alt="GitHub Streak" />
+</p>
+
+---
+
+
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=ArunKumaar-K&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
 
 
 ---
