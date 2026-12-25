@@ -173,15 +173,6 @@ An educational network scanning application.
   <img src="https://streak-stats.demolab.com/?user=ArunKumaar-K&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
-
-<h2 align="center">LeetCode Progress</h2>
-
-<p align="center">
-  <a href="https://leetcode.com/u/ArunKevil/">
-    <img src="https://leetcard.jacoblin.cool/ArunKevil?theme=dark&font=JetBrains+Mono&ext=heatmap" alt="Arun K's LeetCode Stats" />
-  </a>
-</p>
 
 ---
 
@@ -204,6 +195,17 @@ An educational network scanning application.
 - Spring Boot and REST API development
 - SQL and database design
 - OWASP Top 10 and Application Security
+
+---
+
+
+<h2 align="center">LeetCode Progress</h2>
+
+<p align="center">
+  <a href="https://leetcode.com/u/ArunKevil/">
+    <img src="https://leetcard.jacoblin.cool/ArunKevil?theme=dark&font=JetBrains+Mono&ext=heatmap" alt="Arun K's LeetCode Stats" />
+  </a>
+</p>
 
 ---
 
