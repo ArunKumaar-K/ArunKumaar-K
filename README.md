@@ -34,7 +34,7 @@ I'm **Arun K**, a 2026 B.E. Cyber Security graduate with a strong interest in So
 
 I enjoy building practical applications, exploring backend technologies and understanding how to develop secure and reliable software.
 
-- 💻 **Focus:** Java Backend Development
+- 💻 **Focus:** Java Backend Development (Software Engineer) 
 - 🌱 **Learning:** Spring Boot, DSA and SQL
 - 🔐 **Interest:** Application Security & Secure Coding
 - 🎓 **Education:** B.E. Cyber Security, 2026
